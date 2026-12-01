@@ -1,16 +1,19 @@
-## Hi, I'm Kris 👋
+## Kris Neumann
 
 **Cybersecurity Analyst with a GRC Focus | CompTIA Security+ | New York, NY**
 
-I spent 7 years in technical recruiting across the full technology spectrum: IT and infrastructure, software development, data, product, cybersecurity, and GRC/audit, for MSPs, DoD contractors, and enterprise teams. Now I'm moving into security work myself. My projects pair hands-on technical investigation (incident response, packet analysis, hardening) with the governance layer (framework mapping, risk registers, and root-cause control gaps), so I can contribute on both the analyst side and the GRC side.
+I spent 7 years in technical recruiting across the full technology spectrum: IT and infrastructure, software development, data, product, cybersecurity, and GRC/audit, for MSPs, DoD contractors, and enterprise teams. I'm now working in security myself. My projects pair hands-on technical investigation (incident response, packet analysis, hardening) with the governance work behind it (framework mapping, risk registers, and root-cause control gaps), backed by 75+ hands-on labs in detection (Wazuh, Snort), network defense, and Windows/Linux hardening. I'm targeting cybersecurity analyst, SOC, and GRC roles.
 
-### 🔐 Certifications & Training
+### Certifications & Training
 - CompTIA Security+ (2026)
+- Cisco Networking Academy: Network Defense; Networking Basics
+- Google AI Professional Certificate
 - Per Scholas: Cybersecurity with AI Tools, professional training program (2026)
 - ISC2: Foundations of Governance, Risk, and Compliance (Coursera, 2026)
 - Splunk labs: Fundamentals, Using Fields, Statistical Processing, Scheduling Reports & Alerts
+- 75+ hands-on labs across CompTIA CertMaster (37) and Cisco Networking Academy (39)
 
-### 📂 Featured Projects
+### Featured Projects
 | Project | Technical work | GRC layer |
 |---|---|---|
 | [Legacy Server Breach Investigation](https://github.com/KrisNeumann/Legacy-Server-Breach-Incident-Response-Investigation) | Nmap recon, CVE/CVSS verification, containment, hardening of a vulnerable Linux server | Framework mapping, risk register, root-cause policy gaps, post-incident review |
@@ -18,10 +21,22 @@ I spent 7 years in technical recruiting across the full technology spectrum: IT 
 
 **In progress:** SOC 2 control testing against OWASP Juice Shop.
 
-### 🧰 Frameworks & Tools
-**Security operations:** Splunk · Wazuh · Nmap · Wireshark · incident response · vulnerability assessment (CVE/CVSS)
+### Frameworks & Tools
+**Security operations:** Wazuh · Snort · Splunk · Wireshark · Nmap · OpenVAS · Kali Linux · PowerShell · Bash
 
-**GRC:** NIST CSF · NIST 800-53 · CIS Controls v8 · ISO 27001 · SOC 2 · risk registers · control mapping
+**GRC:** NIST CSF · NIST 800-53 · CIS Controls v8 · ISO 27001 · SOC 2 · HIPAA · GDPR · third-party risk · data classification
 
-### 📫 Connect
+<details>
+<summary>Full toolset from labs</summary>
+
+- **Detection & monitoring:** Wazuh, Snort IDS, Splunk, Wireshark, tcpdump, NetFlow, Syslog
+- **Network defense:** OPNsense, iptables, Cisco IOS ACLs (IPv4/IPv6), zone-based policy firewall, TACACS+/RADIUS, IPsec, Packet Tracer
+- **Offensive & testing:** Kali Linux, Nmap, OpenVAS/Greenbone, Social-Engineer Toolkit
+- **Systems & hardening:** Windows Server, Active Directory, Group Policy, AppLocker, EFS, Linux permissions, Docker, Hyper-V
+- **Cryptography & PKI:** OpenSSL, hashing, digital signatures, certificate stores
+- **Scripting & automation:** PowerShell, Bash, cron
+
+</details>
+
+### Contact
 [LinkedIn](https://www.linkedin.com/in/krisneumann)
