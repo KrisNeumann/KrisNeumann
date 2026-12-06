@@ -2,16 +2,18 @@
 
 **Cybersecurity Analyst with a GRC Focus | CompTIA Security+ | New York, NY**
 
-I spent 7 years in technical recruiting across the full technology spectrum: IT and infrastructure, software development, data, product, cybersecurity, and GRC/audit, for MSPs, DoD contractors, and enterprise teams. I'm now working in security myself. My projects pair hands-on technical investigation (incident response, packet analysis, hardening) with the governance work behind it (framework mapping, risk registers, and root-cause control gaps), backed by 75+ hands-on labs in detection (Wazuh, Snort), network defense, and Windows/Linux hardening. I'm targeting cybersecurity analyst, SOC, and GRC roles.
+Security+ certified analyst with 400+ hours of hands-on Per Scholas training and 75+ labs in detection (Wazuh, Snort, Splunk), network defense, and Windows/Linux hardening. My projects pair hands-on technical investigation (incident response, packet analysis, hardening) with the governance work behind it (framework mapping, risk registers, and root-cause control gaps). Before moving into security I spent 3 years in IT operations (Active Directory, endpoint support, SLA-based triage) and 7 years in technical recruiting across the full technology spectrum, including cybersecurity and GRC/audit, for MSPs, DoD contractors, and enterprise teams. I'm targeting cybersecurity analyst, SOC, and GRC roles and am open to relocation.
+
 
 ### Certifications & Training
 - CompTIA Security+ (2026)
+- Splunk Core Certified User
 - Cisco Networking Academy: Network Defense; Networking Basics
 - Google AI Professional Certificate
 - Per Scholas: Cybersecurity with AI Tools, professional training program (2026)
 - ISC2: Foundations of Governance, Risk, and Compliance (Coursera, 2026)
 - Splunk labs: Fundamentals, Using Fields, Statistical Processing, Scheduling Reports & Alerts
-- 75+ hands-on labs across CompTIA CertMaster (37) and Cisco Networking Academy (39)
+- 75+ hands-on labs across CompTIA CertMaster and Cisco Networking Academy
 
 ### Featured Projects
 | Project | Technical work | GRC layer |
@@ -22,7 +24,7 @@ I spent 7 years in technical recruiting across the full technology spectrum: IT 
 **In progress:** SOC 2 control testing against OWASP Juice Shop.
 
 ### Frameworks & Tools
-**Security operations:** Wazuh · Snort · Splunk · Wireshark · Nmap · OpenVAS · Kali Linux · PowerShell · Bash
+**Security operations:** Wazuh · Snort · Splunk · MITRE ATT&CK · Wireshark · Nmap · OpenVAS · Kali Linux · PowerShell · Bash
 
 **GRC:** NIST CSF · NIST 800-53 · CIS Controls v8 · ISO 27001 · SOC 2 · HIPAA · GDPR · third-party risk · data classification
 
