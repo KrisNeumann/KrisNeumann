@@ -2,7 +2,7 @@
 
 **Cybersecurity Analyst with a GRC Focus | CompTIA Security+ | New York, NY**
 
-Security+ certified analyst with 400+ hours of hands-on Per Scholas training and 75+ labs in detection (Wazuh, Snort, Splunk), network defense, and Windows/Linux hardening. My projects pair hands-on technical investigation (incident response, packet analysis, hardening) with the governance work behind it (framework mapping, risk registers, and root-cause control gaps). Before moving into security I spent 3 years in IT operations (Active Directory, endpoint support, SLA-based triage) and 7 years in technical recruiting across the full technology spectrum, including cybersecurity and GRC/audit, for MSPs, DoD contractors, and enterprise teams. I'm targeting cybersecurity analyst, SOC, and GRC roles and am open to relocation.
+Security+ certified analyst with 400+ hours of hands-on Per Scholas training and 75+ labs in detection (Wazuh, Snort, Splunk), network defense, and Windows/Linux hardening. My projects pair hands-on technical investigation (incident response, packet analysis, hardening) with the governance work behind it (framework mapping, risk registers, and root-cause control gaps). Before moving into security I spent 3 years in IT operations (Active Directory, endpoint support, SLA-based triage) and 7 years in technical recruiting across the full technology spectrum, including cybersecurity and GRC/audit, for MSPs, DoD contractors, and enterprise teams.
 
 
 ### Certifications & Training
